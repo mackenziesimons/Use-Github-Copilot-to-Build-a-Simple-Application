@@ -1,0 +1,85 @@
+{
+  "name": "Alex Harper",
+  "role": "Full-Stack Developer",
+  "tagline": "I build fast, accessible web experiences.",
+  "aboutShort": "Developer focused on practical products and clean UX.",
+  "aboutLong": "I design and ship web applications with JavaScript, TypeScript, and modern frontend tooling. I enjoy turning complex workflows into simple interfaces.",
+  "contactBlurb": "Open to freelance and full-time opportunities.",
+  "email": "alex@example.com",
+  "resumeUrl": "https://example.com/resume",
+  "calendarUrl": "https://cal.com/example",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/example"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/example"
+    }
+  ],
+  "highlights": [
+    "Built and launched 8+ production web apps",
+    "Improved Lighthouse performance score to 98",
+    "Led migrations from legacy jQuery to modern frameworks"
+  ],
+  "skills": [
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Node.js",
+    "CSS",
+    "REST APIs"
+  ],
+  "projects": [
+    {
+      "name": "TaskFlow",
+      "description": "A collaborative task dashboard for small teams.",
+      "tags": [
+        "React",
+        "Firebase",
+        "Tailwind"
+      ],
+      "links": {
+        "demo": "https://example.com/taskflow",
+        "repo": "https://github.com/example/taskflow"
+      }
+    },
+    {
+      "name": "Budget Buddy",
+      "description": "A simple personal finance tracker with visual reports.",
+      "tags": [
+        "Vue",
+        "Chart.js",
+        "Vite"
+      ],
+      "links": {
+        "demo": "https://example.com/budget-buddy",
+        "repo": "https://github.com/example/budget-buddy"
+      }
+    }
+  ],
+  "experience": [
+    {
+      "company": "Northwind Labs",
+      "title": "Frontend Engineer",
+      "start": "2023",
+      "end": "Present",
+      "bullets": [
+        "Implemented a design system used across 4 products",
+        "Reduced bundle size by 28% through code splitting",
+        "Partnered with backend team to streamline API contracts"
+      ]
+    },
+    {
+      "company": "Bluepeak Studio",
+      "title": "Web Developer",
+      "start": "2021",
+      "end": "2023",
+      "bullets": [
+        "Delivered marketing sites and internal tools for clients",
+        "Added CI checks and linting to improve release quality"
+      ]
+    }
+  ]
+}

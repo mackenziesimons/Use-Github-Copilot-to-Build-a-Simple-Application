@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Portfolio template — edit data/content.json to customize."
+    />
+
+    <meta property="og:title" content="Portfolio" />
+    <meta
+      property="og:description"
+      content="A simple, fast static portfolio template."
+    />
+    <meta property="og:type" content="website" />
+
+    <title>Portfolio</title>
+
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Go to top">
+          <span class="brand-mark" aria-hidden="true">◆</span>
+          <span class="brand-text" data-bind="name">Your Name</span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="nav-toggle-bars" aria-hidden="true"></span>
+          <span class="sr-only">Toggle navigation</span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li>
+              <button class="theme-toggle" type="button" aria-pressed="false" title="Toggle theme">
+                Theme
+              </button>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container hero-inner">
+          <p class="eyebrow" data-bind="role">Software Developer</p>
+          <h1 class="hero-title">
+            Hi, I’m <span class="accent" data-bind="name">Your Name</span>.
+          </h1>
+          <p class="hero-subtitle" data-bind="tagline">
+            I build clean, reliable web apps and tools.
+          </p>
+
+          <div class="hero-cta">
+            <a class="button primary" href="#projects">View projects</a>
+            <a class="button ghost" data-bind-href="resumeUrl" href="#" target="_blank" rel="noreferrer">
+              Resume
+            </a>
+          </div>
+
+          <ul class="hero-links" id="hero-links" aria-label="Social links">
+            <!-- populated by JS -->
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-head">
+            <h2>About</h2>
+            <p class="section-lede" data-bind="aboutShort">
+              A short intro about you.
+            </p>
+          </div>
+
+          <div class="card">
+            <p data-bind="aboutLong">
+              Write a slightly longer bio here. Share what you’re working on, what you care about,
+              and what kinds of roles or projects you’re interested in.
+            </p>
+
+            <div class="about-bullets">
+              <div>
+                <h3>Highlights</h3>
+                <ul id="highlights-list">
+                  <!-- populated by JS -->
+                </ul>
+              </div>
+
+              <div>
+                <h3>Skills</h3>
+                <div class="tags" id="skills-tags">
+                  <!-- populated by JS -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-head">
+            <h2>Projects</h2>
+            <p class="section-lede">
+              A few things I’ve built. Edit <code>data/content.json</code>.
+            </p>
+          </div>
+
+          <div class="grid" id="projects-grid">
+            <!-- populated by JS -->
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="experience">
+        <div class="container">
+          <div class="section-head">
+            <h2>Experience</h2>
+            <p class="section-lede">Roles, internships, volunteering, or notable work.</p>
+          </div>
+
+          <div class="stack" id="experience-stack">
+            <!-- populated by JS -->
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="section-head">
+            <h2>Contact</h2>
+            <p class="section-lede" data-bind="contactBlurb">
+              Want to collaborate or chat? Reach out.
+            </p>
+          </div>
+
+          <div class="card contact-card">
+            <div class="contact-actions">
+              <a class="button primary" data-bind-href="emailLink" href="mailto:you@example.com">
+                Email me
+              </a>
+              <a class="button ghost" data-bind-href="calendarUrl" href="#" target="_blank" rel="noreferrer">
+                Schedule time
+              </a>
+            </div>
+
+            <p class="small">
+              Or find me at:
+            </p>
+            <ul class="inline-links" id="contact-links">
+              <!-- populated by JS -->
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          © <span id="year"></span>
+          <span data-bind="name">Your Name</span>. Built with a static template.
+        </p>
+        <a class="back-to-top" href="#top">Back to top</a>
+      </div>
+    </footer>
+  </body>
+</html>
